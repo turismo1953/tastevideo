@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TasteVideo — Restaurant Promo Videos</title>
+<meta content="TasteVideo creates 30-second promo videos for restaurants with captions and a clear call-to-action. Fast delivery. White-label available." name="description"/>
+<link href="https://discoverportugal.online/" rel="canonical"/>
+<meta content="TasteVideo — Restaurant Promo Videos" property="og:title"/>
+<meta content="30s vertical videos with captions, music and CTA. €59 + optional extra video for +€29." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://discoverportugal.online/" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="assets/img/tastevideo-logo.svg" rel="icon" type="image/svg+xml"/>
+<style>
+/* Responsive YouTube iframe */
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 560px; /* opcional: limita a largura em desktop */
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+.video-wrapper iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+@media (max-width: 640px) {
+  .video-wrapper { max-width: 100%; }
+}
+</style><style>
+.whatsapp-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:56px;height:56px;border-radius:9999px;
+  background:#25D366;color:#fff;text-decoration:none;
+  box-shadow:0 8px 20px rgba(37,211,102,0.35);
+  transition:transform .15s ease;
+}
+.whatsapp-btn:hover{ transform:translateY(-1px); }
+.wa-icon{ width:22px;height:22px; }
+</style><style>
+/* Floating WhatsApp button */
+.wa-float{
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 64px;
+  height: 64px;
+  border-radius: 9999px;
+  background: #25D366;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 10px 24px rgba(37,211,102,0.45);
+  z-index: 9999;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.wa-float:hover{
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 14px 28px rgba(37,211,102,0.5);
+}
+.wa-float .wa-icon{
+  width: 28px;
+  height: 28px;
+}
+@media (max-width: 480px){
+  .wa-float{ width: 58px; height: 58px; right: 14px; bottom: 14px; }
+  .wa-float .wa-icon{ width: 24px; height: 24px; }
+}
+@media (prefers-reduced-motion: reduce){
+  .wa-float, .wa-float:hover{ transition: none; }
+}
+</style><style>
+/* OVERRIDE — Floating WhatsApp bubble sizing/position */
+.wa-float{ width: 80px; height: 80px; right: 24px; bottom: 24px; }
+.wa-float .wa-icon{ width: 30px; height: 30px; }
+@media (max-width: 480px){
+  .wa-float{ width: 56px; height: 56px; right: 12px; bottom: 12px; }
+  .wa-float .wa-icon{ width: 24px; height: 24px; }
+}
+</style><style>
+.legal-content { max-width: 900px; margin: 12px auto 0; line-height: 1.6; font-size: 0.95rem; }
+.legal-content h3 { margin-top: 1em; }
+.legal-links { margin-top: 8px; font-size: 0.95rem; }
+.legal-links a { margin-right: 14px; }
+</style><style>
+/* Responsive YouTube poster */
+.video-wrapper { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; box-shadow: 0 10px 28px rgba(0,0,0,.12); }
+.video-poster { position: absolute; inset: 0; background-size: cover; background-position: center; cursor: pointer; }
+.video-poster::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.25) 100%); }
+.play-button { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 76px; height: 76px; border-radius: 9999px; background: rgba(255,255,255,.92); display: grid; place-items: center; transition: transform .15s ease, background .15s ease; }
+.play-button svg { width: 28px; height: 28px; }
+.video-poster:hover .play-button { transform: translate(-50%, -50%) scale(1.06); background: #fff; }
+@media (max-width: 480px){
+  .play-button { width: 64px; height: 64px; }
+  .play-button svg { width: 24px; height: 24px; }
+}
+</style></head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="#"><img alt="TasteVideo logo" src="assets/img/tastevideo-logo.svg"/> <span>TasteVideo</span></a>
+<nav class="main-nav">
+<a data-i18n="nav_how" href="#how">How it works</a>
+<a data-i18n="nav_features" href="#features">Features</a>
+<a data-i18n="nav_pricing" href="#pricing">Pricing</a>
+<a data-i18n="nav_faq" href="#faq">FAQ</a>
+<a class="btn small" data-i18n="nav_contact" href="#contact">Contact</a>
+</nav>
+<div class="lang-switch">
+<button class="lang-btn" data-lang="en">EN</button>
+<button class="lang-btn" data-lang="pt">PT</button>
+<button class="lang-btn" data-lang="fr">FR</button>
+<button class="lang-btn" data-lang="es">ES</button>
+</div>
+</div>
+</header>
+<section class="hero">
+<div class="container grid-2">
+<div>
+<h1 data-i18n="hero_title">30s Promo Videos for Restaurants</h1>
+<p class="lead" data-i18n="hero_sub">Get a clean, modern vertical video with captions, music and a strong call-to-action. Delivered fast. White-label ready.</p>
+<div class="cta-row">
+<a class="btn primary" data-i18n="hero_cta" href="#pricing">Order your video</a>
+<a class="btn ghost" data-i18n="hero_secondary" href="#how">See how it works</a>
+</div>
+<ul class="hero-points">
+<li data-i18n="hero_b1">30 seconds · vertical · captions in EN</li>
+<li data-i18n="hero_b2">Add-on: extra video for +29€</li>
+<li data-i18n="hero_b3">Delivery via Google Drive, white label</li>
+<li data-i18n="hero_b4">Your logo appears in the video</li></ul>
+</div>
+<div class="hero-media card shadow">
+<img alt="" src="assets/img/hero-placeholder.jpg"/>
+<div class="video-wrapper"><div class="video-wrapper"><div aria-label="Play Company Video" class="video-poster" data-video="k7iNWcqv2Yw" role="button" style="background-image:url('https://img.youtube.com/vi/k7iNWcqv2Yw/hqdefault.jpg');">
+<div aria-hidden="true" class="play-button">
+<svg fill="none" viewbox="0 0 24 24">
+<circle cx="12" cy="12" opacity="0.08" r="11" stroke="black"></circle>
+<path d="M9 7.5L17 12L9 16.5V7.5Z" fill="black"></path>
+</svg>
+</div>
+</div></div></div>
+<div style="height:16px"></div><div class="video-wrapper"><div class="video-wrapper"><div aria-label="Play TasteVideo Preview" class="video-poster" data-video="7_X9JG3d5nQ" role="button" style="background-image:url('https://img.youtube.com/vi/7_X9JG3d5nQ/hqdefault.jpg');">
+<div aria-hidden="true" class="play-button">
+<svg fill="none" viewbox="0 0 24 24">
+<circle cx="12" cy="12" opacity="0.08" r="11" stroke="black"></circle>
+<path d="M9 7.5L17 12L9 16.5V7.5Z" fill="black"></path>
+</svg>
+</div>
+</div></div></div></div>
+</div>
+</section>
+<section class="section" id="how">
+<div class="container">
+<h2 data-i18n="how_title">How it works</h2>
+<div class="steps grid-3">
+<div class="card step">
+<div class="step-num">1</div>
+<h3 data-i18n="how_s1_t">Send your details</h3>
+<p data-i18n="how_s1_d">Share your restaurant name, logo (optional), and 4–6 photos or short clips.</p>
+</div>
+<div class="card step">
+<div class="step-num">2</div>
+<h3 data-i18n="how_s2_t">We create &amp; edit</h3>
+<p data-i18n="how_s2_d">We assemble a 30s vertical video with captions, music and a CTA.</p>
+</div>
+<div class="card step">
+<div class="step-num">3</div>
+<h3 data-i18n="how_s3_t">Deliver in 24–48h</h3>
+<p data-i18n="how_s3_d">You’ll receive a Google Drive link. Optional add-on: a second version for +29€.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section alt" id="features">
+<div class="container">
+<h2 data-i18n="feat_title">What you get</h2>
+<div class="grid-3">
+<div class="card feature">
+<img alt="" class="icon" src="assets/img/ic-vertical.svg"/>
+<h3 data-i18n="feat_f1_t">Vertical 9:16</h3>
+<p data-i18n="feat_f1_d">Optimized for Reels, TikTok and Shorts.</p>
+</div>
+<div class="card feature">
+<img alt="" class="icon" src="assets/img/ic-captions.svg"/>
+<h3 data-i18n="feat_f2_t">Captions in EN</h3>
+<p data-i18n="feat_f2_d">Clear, legible subtitles included.</p>
+</div>
+<div class="card feature">
+<img alt="" class="icon" src="assets/img/ic-cta.svg"/>
+<h3 data-i18n="feat_f3_t">CTA at the end</h3>
+<p data-i18n="feat_f3_d">Drive bookings or WhatsApp clicks.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="pricing">
+<div class="container">
+<h2 data-i18n="pricing_title">Pricing</h2>
+<div class="grid-2">
+<div class="card price">
+<h3 data-i18n="price_basic_t">Standard Video</h3>
+<div class="price-tag">€59</div>
+<ul>
+<li data-i18n="price_b1">30s vertical video</li>
+<li data-i18n="price_b2">Captions in English</li>
+<li data-i18n="price_b3">Delivery via Google Drive</li>
+</ul>
+<!-- TODO: Replace with your real PayPal checkout link -->
+<a class="btn primary" data-i18n="price_paypal" href="https://www.paypal.com/paypalme/worldinterbusiness/59" rel="noopener" target="_blank">Pay with PayPal</a>
+<a class="btn ghost" data-i18n="price_btn" href="https://wa.me/351928388272?text=Hello%20TasteVideo%2C%20I%20want%20to%20order%20a%2030s%20restaurant%20promo%20video." rel="noopener" target="_blank">Order on WhatsApp</a>
+</div>
+<div class="card price highlight">
+<div class="badge" data-i18n="price_badge">Popular</div>
+<h3 data-i18n="price_upsell_t">Standard + Extra Video</h3>
+<div class="price-tag">€59 + €29</div>
+<ul>
+<li data-i18n="price_u1">Everything in Standard</li>
+<li data-i18n="price_u2">+ 1 additional 30s version</li>
+<li data-i18n="price_u3">Different cut/music/CTA</li>
+</ul>
+<!-- TODO: Replace with your real PayPal checkout link for the bundle -->
+<a class="btn primary" data-i18n="price_btn2" href="https://www.paypal.com/paypalme/worldinterbusiness/88" rel="noopener" target="_blank">Get the Bundle (PayPal)</a>
+<a class="btn ghost" href="https://wa.me/351928388272?text=Hello%20TasteVideo%2C%20I%20want%20the%20Standard%20%2B%20Extra%20Video%20bundle." rel="noopener" target="_blank">Order via WhatsApp</a>
+</div>
+</div>
+<p class="note" data-i18n="price_note">White-label delivery available on request. Invoices via PayPal.</p>
+</div>
+</section>
+<section class="section alt" id="faq">
+<div class="container">
+<h2 data-i18n="faq_title">FAQ</h2>
+<div class="faq">
+<details>
+<summary data-i18n="faq_q1">Can you add my logo and colors?</summary>
+<p data-i18n="faq_a1">Yes. Send your logo (PNG/SVG) and any color codes.</p>
+</details>
+<details>
+<summary data-i18n="faq_q2">Do you offer Portuguese/French/Spanish captions?</summary>
+<p data-i18n="faq_a2">Yes, multilingual captions are available on request.</p>
+</details>
+<details>
+<summary data-i18n="faq_q3">What files will I receive?</summary>
+<p data-i18n="faq_a3">You’ll get an MP4 file via Google Drive with commercial-use rights for your restaurant.</p>
+</details>
+</div>
+</div>
+</section>
+<section class="section" id="contact">
+<div class="container grid-2">
+<div>
+<h2 data-i18n="contact_title">Contact</h2>
+<p data-i18n="contact_sub">Fastest way: WhatsApp.</p>
+<ul class="contact-list">
+</ul>
+</div>
+</div>
+</section>
+<section class="section" id="cookies"><div class="container"><h2>Cookie Policy</h2><div class="legal-content"></div></div></section><section class="section" id="terms"><div class="container"><h2>Terms of Use</h2><div class="legal-content"></div></div></section><section class="section" id="privacy"><div class="container"><h2>Privacy Policy</h2><div class="legal-content"></div></div></section><footer class="site-footer">
+<div class="container">
+<p>© <span id="year"></span> <strong>tastevideo.online</strong> — <span data-i18n="foot_all_rights">All rights reserved</span></p>
+<div class="legal-links"><a data-i18n="link_cookies" href="#cookies">Cookie Policy</a><a data-i18n="link_terms" href="#terms">Terms of Use</a><a data-i18n="link_privacy" href="#privacy">Privacy Policy</a></div></div>
+</footer>
+<script src="js/lang.js"></script>
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+<a aria-label="Open WhatsApp" class="wa-float" href="https://wa.me/351969259164?text=Hello%20TasteVideo%2C%20I%20want%20a%2030s%20restaurant%20promo%20video.%20Details%3A%20https%3A//tastevideo.online/%3Futm_source%3Dsite%26utm_medium%3Dwhatsapp%26utm_campaign%3Dtastevideo" rel="noopener" target="_blank" title="Open WhatsApp">
+<svg aria-hidden="true" class="wa-icon" fill="currentColor" viewbox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+<path d="M26.67 5.33A14.86 14.86 0 0016 1.33C8.72 1.33 2.86 7.19 2.86 14.47c0 2.35.62 4.65 1.79 6.67L3 30.67l9.75-1.57a13.15 13.15 0 006.9 1.94c7.28 0 13.14-5.86 13.14-13.14 0-3.5-1.36-6.79-3.82-9.24zM19.65 27.5c-2.2 0-4.35-.58-6.24-1.67l-.45-.26-5.78.93.96-5.64-.29-.46a12.08 12.08 0 01-1.87-6.42c0-6.69 5.44-12.13 12.13-12.13s12.13 5.44 12.13 12.13S26.34 27.5 19.65 27.5z"></path>
+<path d="M19.11 17.07c-.27-.14-1.57-.77-1.81-.85-.24-.09-.42-.14-.6.14-.18.27-.69.85-.85 1.02-.16.18-.31.2-.58.07-.27-.14-1.14-.42-2.17-1.34-.8-.71-1.35-1.58-1.51-1.85-.16-.27-.02-.42.12-.55.12-.12.27-.31.4-.47.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.47-.07-.14-.6-1.45-.82-1.99-.22-.53-.44-.46-.6-.46h-.51c-.18 0-.47.07-.71.34-.24.27-.94.92-.94 2.25 0 1.34.96 2.64 1.09 2.82.14.18 1.88 2.87 4.56 4.02.64.27 1.14.43 1.53.55.64.2 1.23.17 1.7.1.52-.08 1.57-.64 1.79-1.27.22-.63.22-1.18.15-1.29-.07-.11-.25-.18-.52-.32z"></path>
+</svg>
+</a><script>
+(function(){
+  var phone = '351969259164';
+  var msgs = {
+    en: 'Hello TasteVideo, I want a 30s restaurant promo video. Details: https://tastevideo.online/?utm_source=site&utm_medium=whatsapp&utm_campaign=tastevideo',
+    pt: 'Olá TasteVideo, quero um vídeo promocional de 30s para restaurante. Detalhes: https://tastevideo.online/?utm_source=site&utm_medium=whatsapp&utm_campaign=tastevideo',
+    fr: 'Bonjour TasteVideo, je veux une vidéo promo de 30 s pour un restaurant. Détails : https://tastevideo.online/?utm_source=site&utm_medium=whatsapp&utm_campaign=tastevideo',
+    es: 'Hola TasteVideo, quiero un vídeo promocional de 30 s para restaurante. Detalles: https://tastevideo.online/?utm_source=site&utm_medium=whatsapp&utm_campaign=tastevideo'
+  };
+  function getLang(){
+    var l = (document.documentElement.lang || '').toLowerCase();
+    if (msgs[l]) return l;
+    try { var s = (localStorage.getItem('lang') || '').toLowerCase(); if (msgs[s]) return s; } catch(e){}
+    return 'en';
+  }
+  function updateHref(){
+    var a = document.querySelector('a.wa-float'); if (!a) return;
+    var text = msgs[getLang()] || msgs.en;
+    a.href = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(text);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', updateHref);
+  else updateHref();
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.lang-btn'); if (!b) return;
+    var lang = (b.getAttribute('data-lang') || 'en').toLowerCase();
+    try { localStorage.setItem('lang', lang); } catch(e){}
+    document.documentElement.lang = lang;
+    updateHref();
+  });
+  window.updateWhatsAppHref = updateHref;
+})();
+</script><script>
+(function(){
+  var T = {'cookies_title': {'en': 'Cookie Policy', 'pt': 'Política de Cookies', 'fr': 'Politique de cookies', 'es': 'Política de cookies'}, 'cookies_body': {'en': '<p>We use essential cookies to run this site and optional analytics cookies to improve performance. You can disable non‑essential cookies at any time in your browser.</p>\n<h3>What we collect</h3>\n<p>Anonymous usage data (pages visited, device type) and basic referral information.</p>\n<h3>How to manage</h3>\n<p>Most browsers let you block/clear cookies. Note that some features may stop working if you block essential cookies.</p>', 'pt': '<p>Usamos cookies essenciais para o funcionamento do site e cookies de análise opcionais para melhorar o desempenho. Pode desativar os cookies não essenciais no seu navegador a qualquer momento.</p>\n<h3>O que recolhemos</h3>\n<p>Dados de utilização anónimos (páginas visitadas, tipo de dispositivo) e informações básicas de origem (referral).</p>\n<h3>Como gerir</h3>\n<p>A maioria dos navegadores permite bloquear/limpar cookies. Algumas funcionalidades podem não funcionar se bloquear cookies essenciais.</p>', 'fr': '<p>Nous utilisons des cookies essentiels pour le fonctionnement du site et des cookies d’analyse facultatifs pour améliorer les performances. Vous pouvez désactiver les cookies non essentiels à tout moment dans votre navigateur.</p>\n<h3>Ce que nous collectons</h3>\n<p>Données d’utilisation anonymes (pages visitées, type d’appareil) et informations de provenance.</p>\n<h3>Gestion</h3>\n<p>La plupart des navigateurs permettent de bloquer/supprimer les cookies. Certaines fonctionnalités peuvent ne plus fonctionner si vous bloquez les cookies essentiels.</p>', 'es': '<p>Usamos cookies esenciales para el funcionamiento del sitio y cookies de análisis opcionales para mejorar el rendimiento. Puedes desactivar las cookies no esenciales en tu navegador en cualquier momento.</p>\n<h3>Qué recopilamos</h3>\n<p>Datos de uso anónimos (páginas visitadas, tipo de dispositivo) e información básica de referencia.</p>\n<h3>Cómo gestionarlos</h3>\n<p>La mayoría de los navegadores permiten bloquear/borrar cookies. Algunas funciones pueden dejar de funcionar si bloqueas las cookies esenciales.</p>'}, 'terms_title': {'en': 'Terms of Use', 'pt': 'Termos de Uso', 'fr': 'Conditions d’utilisation', 'es': 'Términos de uso'}, 'terms_body': {'en': '<p>By ordering you confirm you have the rights to the materials you provide (logo, photos, clips) and grant us permission to edit them into a promo video for your restaurant.</p>\n<p>Delivery is digital via Google Drive. Revisions are limited to factual fixes (typos, logo swap); creative changes may require a new order.</p>', 'pt': '<p>Ao fazer a encomenda, confirma que tem direitos sobre os materiais fornecidos (logótipo, fotos, clips) e autoriza a sua edição para um vídeo promocional do seu restaurante.</p>\n<p>A entrega é digital via Google Drive. Revisões limitam‑se a correções factuais (erros de texto, troca de logótipo); alterações criativas podem exigir uma nova encomenda.</p>', 'fr': '<p>En commandant, vous confirmez détenir les droits sur les contenus fournis (logo, photos, vidéos) et nous autorisez à les monter dans une vidéo promotionnelle pour votre restaurant.</p>\n<p>La livraison est numérique via Google Drive. Les retouches se limitent aux corrections factuelles (fautes, remplacement du logo) ; les changements créatifs peuvent nécessiter une nouvelle commande.</p>', 'es': '<p>Al realizar el pedido, confirmas que tienes derechos sobre los materiales proporcionados (logo, fotos, clips) y nos autorizas a editarlos en un vídeo promocional para tu restaurante.</p>\n<p>La entrega es digital vía Google Drive. Las revisiones se limitan a correcciones objetivas (errores de texto, cambio de logo); los cambios creativos pueden requerir un nuevo pedido.</p>'}, 'privacy_title': {'en': 'Privacy Policy', 'pt': 'Política de Privacidade', 'fr': 'Politique de confidentialité', 'es': 'Política de privacidad'}, 'privacy_body': {'en': '<p>We only collect the data needed to deliver your video (contact details, project files). We do not sell your data. You can request deletion at any time by contacting us.</p>\n<p>We may use anonymous analytics to understand site usage and improve our service.</p>', 'pt': '<p>Recolhemos apenas os dados necessários para entregar o seu vídeo (contactos, ficheiros do projeto). Não vendemos os seus dados. Pode solicitar a eliminação a qualquer momento.</p>\n<p>Podemos usar análises anónimas para compreender o uso do site e melhorar o serviço.</p>', 'fr': '<p>Nous ne collectons que les données nécessaires pour livrer votre vidéo (coordonnées, fichiers du projet). Nous ne vendons pas vos données. Vous pouvez demander la suppression à tout moment.</p>\n<p>Nous pouvons utiliser des analyses anonymes pour comprendre l’usage du site et améliorer notre service.</p>', 'es': '<p>Recopilamos solo los datos necesarios para entregar tu vídeo (datos de contacto, archivos del proyecto). No vendemos tus datos. Puedes solicitar su eliminación en cualquier momento.</p>\n<p>Podemos usar analíticas anónimas para entender el uso del sitio y mejorar el servicio.</p>'}};
+  function getLang(){
+    var l = (document.documentElement.lang || '').toLowerCase();
+    try { var s = (localStorage.getItem('lang')||'').toLowerCase(); if (s) l = s; } catch(e){}
+    return ['en','pt','fr','es'].indexOf(l) > -1 ? l : 'en';
+  }
+  function fillLegal(){
+    var lang = getLang();
+    var cookies = document.getElementById('cookies');
+    var terms   = document.getElementById('terms');
+    var privacy = document.getElementById('privacy');
+    if (cookies){
+      var h = cookies.querySelector('h2');
+      var c = cookies.querySelector('.legal-content');
+      if (h) h.textContent = T.cookies_title[lang];
+      if (c) c.innerHTML   = T.cookies_body[lang];
+    }
+    if (terms){
+      var h = terms.querySelector('h2');
+      var c = terms.querySelector('.legal-content');
+      if (h) h.textContent = T.terms_title[lang];
+      if (c) c.innerHTML   = T.terms_body[lang];
+    }
+    if (privacy){
+      var h = privacy.querySelector('h2');
+      var c = privacy.querySelector('.legal-content');
+      if (h) h.textContent = T.privacy_title[lang];
+      if (c) c.innerHTML   = T.privacy_body[lang];
+    }
+    // Footer links
+    var lkC = document.querySelector('[data-i18n="link_cookies"]');
+    var lkT = document.querySelector('[data-i18n="link_terms"]');
+    var lkP = document.querySelector('[data-i18n="link_privacy"]');
+    if (lkC) lkC.textContent = T.cookies_title[lang];
+    if (lkT) lkT.textContent = T.terms_title[lang];
+    if (lkP) lkP.textContent = T.privacy_title[lang];
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fillLegal);
+  else fillLegal();
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.lang-btn'); if (!b) return;
+    try { localStorage.setItem('lang', (b.getAttribute('data-lang')||'en').toLowerCase()); } catch(e){}
+    fillLegal();
+  });
+  window.updateLegalTexts = fillLegal;
+})();
+</script><script>
+/* YouTube lazy loader */
+(function(){
+  function toIframe(id, mute){
+    var src = "https://www.youtube.com/embed/" + id + "?autoplay=1&rel=0&modestbranding=1&playsinline=1" + (mute ? "&mute=1" : "");
+    var f = document.createElement("iframe");
+    f.setAttribute("src", src);
+    f.setAttribute("title", "YouTube Video");
+    f.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
+    f.setAttribute("allowfullscreen", "true");
+    f.style.position = "absolute"; f.style.inset = "0"; f.style.width = "100%"; f.style.height = "100%";
+    return f;
+  }
+  document.addEventListener("click", function(e){
+    var poster = e.target.closest(".video-poster"); if (!poster) return;
+    var id = poster.getAttribute("data-video");
+    var mute = poster.getAttribute("data-mute") === "1";
+    var wrap = poster.closest(".video-wrapper");
+    if (!id || !wrap) return;
+    wrap.innerHTML = ""; // limpa poster
+    wrap.appendChild(toIframe(id, mute));
+  });
+  // Se algum poster tiver autoplay imediato (ex.: data-autoplay="immediate"), troca por iframe muted já no load
+  function boot(){
+    document.querySelectorAll(".video-poster[data-autoplay='immediate']").forEach(function(p){
+      var id = p.getAttribute("data-video");
+      var wrap = p.closest(".video-wrapper");
+      if (id && wrap){ wrap.innerHTML = ""; wrap.appendChild(toIframe(id, true)); }
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
+})();</script></body>
+</html>
